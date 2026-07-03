@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO XHR GENE CRUD-3</title>
+
+    <link rel="stylesheet" 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" 
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" 
+        crossorigin="anonymous">
+
+    <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+        crossorigin="anonymous" 
+        referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./assests/css/style.css">
+</head>
+<body>
+    
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <div class="col-md-6 offset-md-3">
+                <div class="card xhrform">
+                    <div class="card-header text-center">
+                         <h1>TODO XHR GENE</h1>
+                    </div>
+                    <div class="card-body">
+                        <form action="" id="todoForm">
+
+                            <div class="form-group">
+                                <label for="title" class="font-weight-bold">
+                                    TITLE*
+                                </label>
+                                <input type="text" required class="form-control" id="title">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="status" class="font-weight-bold">
+                                    STATUS*
+                                </label>
+                                <select class="form-control" required id="completed">
+                                    <option value="true">Complete</option>
+                                    <option value="false">Pending</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="userId" class="font-weight-bold">
+                                    USER ID*
+                                </label>
+                                <select name="" required id="userId" class="form-control">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                </select>
+                            </div>
+
+                            <button class="btn btn-sm btn-block btn-outline-warning" id="AddButton">
+                                ADD DATA
+                            </button>
+
+                            <button type="button" class="btn btn-sm btn-block btn-outline-success d-none" id="UpdateButton">
+                                UPDATE DATA
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5" id="todoContainer">
+            <!-- <div class="col-md-3">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <h5>STATUS</h5>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p>TITLE</p>
+                    </div>
+
+
+                    <div class="card-footer d-flex justify-content-between">
+                        <button>
+                            <i type="button" class="fa-regular fa-pen-to-square text-info"></i>
+                        </button>
+
+                        <button>
+                            <i type="button" class="fa-solid fa-trash text-danger"></i>
+                        </button>
+
+                        
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </div>
+
+    <div class="spinner d-none" id="spinner">
+        <div class="spinner-border text-warning" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" 
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" 
+        crossorigin="anonymous">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" 
+        crossorigin="anonymous">
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assests/js/app.js"></script>
+
+
+</body>
+</html>

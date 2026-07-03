@@ -1,0 +1,36 @@
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(256, 256, 256, .750);
+}
+
+.card-header h5{
+    height: 40px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card-header{
+    background-color: rgb(150, 112, 43);
+}
+
+.card-body{
+    background-color: rgb(176, 193, 211);
+}
+
+.card-footer{
+    background-color: cornflowerblue;
+}
+
+body{background-color: rgb(122, 125, 128);}
+
+.highlight{
+    border: 4px solid maroon;
+}
